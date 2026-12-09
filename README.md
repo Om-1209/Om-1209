@@ -57,13 +57,6 @@
 | Live News Search | React, Node.js |
 
 
-## 📜 Certifications
-
-- NPTEL - Deep Learning
-- NPTEL - Edge Computing
-- Udemy - Machine Learning with Python
-- Udemy - Java Programming Masterclass
-
 ## 📊 GitHub Statistics
 
 ![GitHub Streak](https://streak-stats.demolab.com/?user=Om-1209&theme=tokyonight)
