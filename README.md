@@ -45,8 +45,7 @@
 ### Developer Tools
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
+
 
 ## 🚀 Featured Projects
 
@@ -54,16 +53,9 @@
 |---|---|
 | E-Commerce Website | React, Node.js, Express, Razorpay |
 | AI-Powered Sales CRM | MERN Stack |
-| FutureGen - Genetic Health Risk Prediction | Python, ML, Flask |
-| PathFinder - Routing Visualizer | Python, Graph Algorithms |
 | Online Crime Reporting System | PHP, MySQL |
 | Live News Search | React, Node.js |
 
-## 🏆 Achievements
-
-- Best Paper Award - AICTE-Sponsored National Conference (NCAITM 2025).
-- Ranked 9th university-wide in academic examinations.
-- First Prize in Cyber Security Paper Presentation.
 
 ## 📜 Certifications
 
