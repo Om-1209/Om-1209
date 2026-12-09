@@ -6,7 +6,7 @@
 
 - 💼 Currently working as an OCC Developer at Suavis India Software Services.
 - 🎓 MCA Graduate with 8.42 CGPA.
-- 💻 Experienced in Full-Stack Development and Oracle Commerce Cloud.
+- 💻 Experience in Full-Stack Development.
 - 🤖 Interested in Artificial Intelligence and Machine Learning.
 - 🌱 Continuously learning and exploring new technologies.
 - 📍 Pune, Maharashtra, India.
